@@ -219,7 +219,7 @@ model's global land fraction. Across-model median [5–95%] of GSAT − GMST:
 |---|---|---|---|---|---|
 | SST with air temperature over sea ice | 34 | 0.11 °C [0.05–0.16] | 8% [5–11] | 0.02 °C/decade | 7% [4–11] |
 | SST, open water only | 34 | 0.18 °C [0.09–0.26] | 13% [9–16] | 0.03 °C/decade | 11% [6–15] |
-| SST, 60°S–60°N only | 45 | 0.18 °C [0.08–0.26] | 14% [8–17] | 0.03 °C/decade | 12% [5–17] |
+| SST, 60°S–60°N only | 45 | 0.18 °C [0.08–0.25] | 14% [8–17] | 0.03 °C/decade | 12% [5–17] |
 | SST, all ocean | 45 | 0.20 °C [0.11–0.28] | 15% [11–18] | 0.04 °C/decade | 14% [9–17] |
 
 The first row is the closest analogue of infilled observational products. The

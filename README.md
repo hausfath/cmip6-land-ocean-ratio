@@ -59,12 +59,27 @@ treatment; this matching is approximate.
 ### Global air temperature versus blended global temperature
 
 The same series give a rough estimate of how much faster global air
-temperature (GSAT) warms than a blended land-air / SST mean (GMST) in these
-models: about 8% [5–11%], or 0.11 °C by 2016–2025 relative to 1850–1900, when
-air temperature is used over sea ice, and 13–15% for the other ocean
-treatments (`scripts/gsat_gmst_blend.py`, details in METHODS.md). This is a
-property of the models and does not establish the size or sign of the
-difference in the real world.
+temperature (GSAT, global `tas`) warms than a blended land-air / SST mean
+(GMST) in these models. GMST is built for each model as land fraction × land
+`tas` plus ocean fraction × one of the ocean series below. Values are
+across-model medians with 5–95% ranges; warming is relative to 1850–1900.
+
+| Ocean term in blended GMST | Models | GSAT − GMST, 2016–2025 | Share of GSAT | GSAT − GMST, 1979–2025 trend | Share of GSAT |
+|---|---|---|---|---|---|
+| SST with air temperature over sea ice | 34 | 0.11 °C [0.05–0.16] | 8% [5–11] | 0.019 °C/decade [0.008–0.032] | 7% [4–11] |
+| SST, open water only (boxes with more than 15% ice dropped) | 34 | 0.18 °C [0.09–0.26] | 13% [9–16] | 0.029 °C/decade [0.011–0.053] | 11% [6–15] |
+| SST, 60°S–60°N only | 45 | 0.18 °C [0.08–0.25] | 14% [8–17] | 0.030 °C/decade [0.009–0.057] | 12% [5–17] |
+| SST, all ocean (under-ice water near freezing) | 45 | 0.20 °C [0.11–0.28] | 15% [11–18] | 0.036 °C/decade [0.015–0.061] | 14% [9–17] |
+
+For reference, the median model GSAT warming is 1.25 °C for 2016–2025 and
+0.25 °C/decade for 1979–2025. The first row is the closest analogue of
+infilled observational products; the all-ocean row is an upper bound that no
+product uses. The reduced-domain rows weight the remaining ocean by the full
+ocean fraction, no observational coverage masking is applied, and the two
+ice-aware rows cover the 34 models with sea-ice concentration on the SST grid
+(`scripts/gsat_gmst_blend.py`, details in METHODS.md). This is a property of
+the models and does not establish the size or sign of the difference in the
+real world.
 
 ### Check against published values
 
