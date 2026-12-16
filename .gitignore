@@ -1,0 +1,11 @@
+# raw and intermediate data that can be re-fetched or regenerated
+data/runs/
+data/fx/*.nc
+data/obs/
+data/tmp/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/
+outputs/compare_stdout.txt

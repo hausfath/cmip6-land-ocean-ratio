@@ -1,0 +1,12 @@
+# Analysis and figures
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.9
+requests>=2.31
+# Acquisition only (scripts/build_pilot_manifest.py ... acquire_land_ocean.py)
+xarray>=2024.6
+zarr<3
+gcsfs>=2024.6
+dask>=2024.6
+netCDF4>=1.7
+cftime>=1.6
